@@ -1,7 +1,7 @@
 # ℹ️ About 
 We test a mongodb CRUD
   - mongodb atlas connection
-  - authentication
+  - authentication (manual cookie - jwt - bycrypt)
   - navbar and footer
   - dark/light theme
   - buttons, inputs, links and card UIs
